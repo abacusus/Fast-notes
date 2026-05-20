@@ -55,7 +55,7 @@ python script.py
 
 ## 📄 Convert Notebook to PDF
 
-You can use the online tools to convert it such as vertopal.com(works perfectly fine)
+You can use the online tools to convert it such as [runcell.dev](https://www.runcell.dev/tool/jupyter-to-pdf)(works perfectly fine)
 
 
 
